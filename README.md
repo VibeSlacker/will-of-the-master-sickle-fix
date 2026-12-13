@@ -1,5 +1,7 @@
 # Will Of The Master: Sickle Fix
 
+**Check out [EzSpawn](https://ezspawn.com), AI-managed game server hosting.**
+
 A patched `ThrallLife.pak` for **Conan Exiles Enhanced** that changes how thralls behave on a Sickle (fiber) order.
 
 **Version 2.0**
